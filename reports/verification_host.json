@@ -1,0 +1,269 @@
+{
+  "model_version": "v1-88d4d8e19a74",
+  "checks_passed": 56,
+  "countries_and_aggregate_checked": 44,
+  "checks": [
+    {
+      "check": "health",
+      "http": 200
+    },
+    {
+      "check": "predict all",
+      "http": 200
+    },
+    {
+      "check": "predict United Kingdom",
+      "http": 200
+    },
+    {
+      "check": "predict Germany",
+      "http": 200
+    },
+    {
+      "check": "predict EIRE",
+      "http": 200
+    },
+    {
+      "check": "predict France",
+      "http": 200
+    },
+    {
+      "check": "predict Norway",
+      "http": 200
+    },
+    {
+      "check": "predict Spain",
+      "http": 200
+    },
+    {
+      "check": "predict Hong Kong",
+      "http": 200
+    },
+    {
+      "check": "predict Portugal",
+      "http": 200
+    },
+    {
+      "check": "predict Singapore",
+      "http": 200
+    },
+    {
+      "check": "predict Netherlands",
+      "http": 200
+    },
+    {
+      "check": "predict Belgium",
+      "http": 200
+    },
+    {
+      "check": "predict Switzerland",
+      "http": 200
+    },
+    {
+      "check": "predict Sweden",
+      "http": 200
+    },
+    {
+      "check": "predict Channel Islands",
+      "http": 200
+    },
+    {
+      "check": "predict Australia",
+      "http": 200
+    },
+    {
+      "check": "predict Malta",
+      "http": 200
+    },
+    {
+      "check": "predict Italy",
+      "http": 200
+    },
+    {
+      "check": "predict Cyprus",
+      "http": 200
+    },
+    {
+      "check": "predict Austria",
+      "http": 200
+    },
+    {
+      "check": "predict Finland",
+      "http": 200
+    },
+    {
+      "check": "predict RSA",
+      "http": 200
+    },
+    {
+      "check": "predict Unspecified",
+      "http": 200
+    },
+    {
+      "check": "predict Greece",
+      "http": 200
+    },
+    {
+      "check": "predict United Arab Emirates",
+      "http": 200
+    },
+    {
+      "check": "predict Denmark",
+      "http": 200
+    },
+    {
+      "check": "predict Poland",
+      "http": 200
+    },
+    {
+      "check": "predict USA",
+      "http": 200
+    },
+    {
+      "check": "predict Japan",
+      "http": 200
+    },
+    {
+      "check": "predict Canada",
+      "http": 200
+    },
+    {
+      "check": "predict Iceland",
+      "http": 200
+    },
+    {
+      "check": "predict Lithuania",
+      "http": 200
+    },
+    {
+      "check": "predict Israel",
+      "http": 200
+    },
+    {
+      "check": "predict Bahrain",
+      "http": 200
+    },
+    {
+      "check": "predict Lebanon",
+      "http": 200
+    },
+    {
+      "check": "predict European Community",
+      "http": 200
+    },
+    {
+      "check": "predict Brazil",
+      "http": 200
+    },
+    {
+      "check": "predict Thailand",
+      "http": 200
+    },
+    {
+      "check": "predict Korea",
+      "http": 200
+    },
+    {
+      "check": "predict West Indies",
+      "http": 200
+    },
+    {
+      "check": "predict Nigeria",
+      "http": 200
+    },
+    {
+      "check": "predict Bermuda",
+      "http": 200
+    },
+    {
+      "check": "predict Czech Republic",
+      "http": 200
+    },
+    {
+      "check": "predict Saudi Arabia",
+      "http": 200
+    },
+    {
+      "check": "mid-month historical start",
+      "http": 200
+    },
+    {
+      "check": "month-end historical start",
+      "http": 200
+    },
+    {
+      "check": "unknown country",
+      "http": 400
+    },
+    {
+      "check": "invalid date",
+      "http": 400
+    },
+    {
+      "check": "missing date",
+      "http": 400
+    },
+    {
+      "check": "malformed JSON",
+      "http": 400
+    },
+    {
+      "check": "unsupported future date",
+      "http": 422
+    },
+    {
+      "check": "prediction logs",
+      "http": 200
+    },
+    {
+      "check": "invalid log limit",
+      "http": 400
+    },
+    {
+      "check": "train from mounted/configured source",
+      "http": 200
+    },
+    {
+      "check": "training logs",
+      "http": 200
+    }
+  ],
+  "forecasts": {
+    "all": {
+      "baseline_revenue": 182877.60100000002,
+      "country": "all",
+      "end_date": "2019-08-30",
+      "horizon_days": 30,
+      "model_version": "v1-88d4d8e19a74",
+      "novel": false,
+      "predicted_revenue": 170126.7254358822,
+      "retrospective": false,
+      "start_date": "2019-08-01",
+      "trained_through": "2019-07-31"
+    },
+    "United Kingdom": {
+      "baseline_revenue": 169826.811,
+      "country": "United Kingdom",
+      "end_date": "2019-08-30",
+      "horizon_days": 30,
+      "model_version": "v1-88d4d8e19a74",
+      "novel": false,
+      "predicted_revenue": 156418.0193538967,
+      "retrospective": false,
+      "start_date": "2019-08-01",
+      "trained_through": "2019-07-31"
+    },
+    "Germany": {
+      "baseline_revenue": 2679.1,
+      "country": "Germany",
+      "end_date": "2019-08-30",
+      "horizon_days": 30,
+      "model_version": "v1-88d4d8e19a74",
+      "novel": false,
+      "predicted_revenue": 2335.042303301156,
+      "retrospective": false,
+      "start_date": "2019-08-01",
+      "trained_through": "2019-07-31"
+    }
+  }
+}

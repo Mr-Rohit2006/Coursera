@@ -1,0 +1,580 @@
+{
+  "source_commit": "fd6182c4458bccb56024047a1a85f506a90caf98",
+  "revenue_units": "As recorded in the source files",
+  "revenue_rule": "Sum invoice-line price or total_price as stored, including negatives and repeated rows.",
+  "cs-train": {
+    "files": 21,
+    "schemas_and_file_counts": [
+      [
+        [
+          "country",
+          "customer_id",
+          "day",
+          "invoice",
+          "month",
+          "price",
+          "stream_id",
+          "times_viewed",
+          "year"
+        ],
+        7
+      ],
+      [
+        [
+          "country",
+          "customer_id",
+          "day",
+          "invoice",
+          "month",
+          "stream_id",
+          "times_viewed",
+          "total_price",
+          "year"
+        ],
+        2
+      ],
+      [
+        [
+          "StreamID",
+          "TimesViewed",
+          "country",
+          "customer_id",
+          "day",
+          "invoice",
+          "month",
+          "total_price",
+          "year"
+        ],
+        2
+      ],
+      [
+        [
+          "StreamID",
+          "TimesViewed",
+          "country",
+          "customer_id",
+          "day",
+          "invoice",
+          "month",
+          "price",
+          "year"
+        ],
+        10
+      ]
+    ],
+    "row_types": {
+      "StreamID": [
+        "str"
+      ],
+      "TimesViewed": [
+        "int"
+      ],
+      "country": [
+        "str"
+      ],
+      "customer_id": [
+        "Decimal",
+        "NoneType"
+      ],
+      "day": [
+        "str"
+      ],
+      "invoice": [
+        "str"
+      ],
+      "month": [
+        "str"
+      ],
+      "price": [
+        "Decimal"
+      ],
+      "stream_id": [
+        "str"
+      ],
+      "times_viewed": [
+        "int"
+      ],
+      "total_price": [
+        "Decimal"
+      ],
+      "year": [
+        "str"
+      ]
+    },
+    "null_counts": {
+      "customer_id": 189762
+    },
+    "rows": 815011,
+    "countries": 43,
+    "start": "2017-11-28",
+    "end": "2019-07-31",
+    "observed_dates": 495,
+    "calendar_dates": 611,
+    "negative_prices": 3,
+    "repeat_identical_rows_within_file": 28844,
+    "dates_outside_filename_month": 0,
+    "total_revenue": "3914197.366",
+    "by_country": [
+      {
+        "country": "United Kingdom",
+        "rows": 751228,
+        "revenue": "3521513.505"
+      },
+      {
+        "country": "EIRE",
+        "rows": 13577,
+        "revenue": "107069.21"
+      },
+      {
+        "country": "Germany",
+        "rows": 13336,
+        "revenue": "49271.821"
+      },
+      {
+        "country": "France",
+        "rows": 9899,
+        "revenue": "40565.14"
+      },
+      {
+        "country": "Norway",
+        "rows": 796,
+        "revenue": "38494.75"
+      },
+      {
+        "country": "Spain",
+        "rows": 2606,
+        "revenue": "16040.99"
+      },
+      {
+        "country": "Hong Kong",
+        "rows": 276,
+        "revenue": "14452.57"
+      },
+      {
+        "country": "Portugal",
+        "rows": 1815,
+        "revenue": "13528.67"
+      },
+      {
+        "country": "Singapore",
+        "rows": 310,
+        "revenue": "13175.92"
+      },
+      {
+        "country": "Netherlands",
+        "rows": 4024,
+        "revenue": "12322.80"
+      },
+      {
+        "country": "Belgium",
+        "rows": 2166,
+        "revenue": "11190.61"
+      },
+      {
+        "country": "Switzerland",
+        "rows": 2326,
+        "revenue": "9284.05"
+      },
+      {
+        "country": "Sweden",
+        "rows": 1156,
+        "revenue": "7876.76"
+      },
+      {
+        "country": "Channel Islands",
+        "rows": 1287,
+        "revenue": "7610.12"
+      },
+      {
+        "country": "Australia",
+        "rows": 1543,
+        "revenue": "6872.63"
+      },
+      {
+        "country": "Malta",
+        "rows": 219,
+        "revenue": "6085.34"
+      },
+      {
+        "country": "Italy",
+        "rows": 1049,
+        "revenue": "5910.19"
+      },
+      {
+        "country": "Cyprus",
+        "rows": 907,
+        "revenue": "4976.30"
+      },
+      {
+        "country": "Austria",
+        "rows": 719,
+        "revenue": "3390.89"
+      },
+      {
+        "country": "Finland",
+        "rows": 749,
+        "revenue": "3364.65"
+      },
+      {
+        "country": "RSA",
+        "rows": 111,
+        "revenue": "3105.75"
+      },
+      {
+        "country": "Unspecified",
+        "rows": 614,
+        "revenue": "3045.36"
+      },
+      {
+        "country": "Greece",
+        "rows": 627,
+        "revenue": "2437.37"
+      },
+      {
+        "country": "United Arab Emirates",
+        "rows": 462,
+        "revenue": "2400.21"
+      },
+      {
+        "country": "Denmark",
+        "rows": 629,
+        "revenue": "1818.51"
+      },
+      {
+        "country": "Poland",
+        "rows": 429,
+        "revenue": "1510.71"
+      },
+      {
+        "country": "USA",
+        "rows": 266,
+        "revenue": "1185.10"
+      },
+      {
+        "country": "Japan",
+        "rows": 514,
+        "revenue": "1083.12"
+      },
+      {
+        "country": "Canada",
+        "rows": 223,
+        "revenue": "1053.10"
+      },
+      {
+        "country": "Iceland",
+        "rows": 195,
+        "revenue": "509.86"
+      },
+      {
+        "country": "Lithuania",
+        "rows": 189,
+        "revenue": "494.41"
+      },
+      {
+        "country": "Israel",
+        "rows": 139,
+        "revenue": "457.59"
+      },
+      {
+        "country": "Bahrain",
+        "rows": 126,
+        "revenue": "439.49"
+      },
+      {
+        "country": "Lebanon",
+        "rows": 58,
+        "revenue": "358.61"
+      },
+      {
+        "country": "European Community",
+        "rows": 61,
+        "revenue": "294.05"
+      },
+      {
+        "country": "Brazil",
+        "rows": 94,
+        "revenue": "256.31"
+      },
+      {
+        "country": "Thailand",
+        "rows": 76,
+        "revenue": "227.97"
+      },
+      {
+        "country": "Korea",
+        "rows": 63,
+        "revenue": "150.24"
+      },
+      {
+        "country": "West Indies",
+        "rows": 54,
+        "revenue": "122.77"
+      },
+      {
+        "country": "Nigeria",
+        "rows": 32,
+        "revenue": "109.28"
+      },
+      {
+        "country": "Bermuda",
+        "rows": 34,
+        "revenue": "84.70"
+      },
+      {
+        "country": "Czech Republic",
+        "rows": 17,
+        "revenue": "31.83"
+      },
+      {
+        "country": "Saudi Arabia",
+        "rows": 10,
+        "revenue": "24.11"
+      }
+    ],
+    "dataset_fingerprint": "b278301274063243e0e95baef8abf5db082a66f279b6da4abcbc7672c2767377",
+    "days_without_rows": 116
+  },
+  "cs-production": {
+    "files": 5,
+    "schemas_and_file_counts": [
+      [
+        [
+          "country",
+          "customer_id",
+          "day",
+          "invoice",
+          "month",
+          "price",
+          "stream_id",
+          "times_viewed",
+          "year"
+        ],
+        4
+      ],
+      [
+        [
+          "country",
+          "customer_id",
+          "day",
+          "invoice",
+          "month",
+          "stream_id",
+          "times_viewed",
+          "total_price",
+          "year"
+        ],
+        1
+      ]
+    ],
+    "row_types": {
+      "country": [
+        "str"
+      ],
+      "customer_id": [
+        "Decimal",
+        "NoneType"
+      ],
+      "day": [
+        "str"
+      ],
+      "invoice": [
+        "str"
+      ],
+      "month": [
+        "str"
+      ],
+      "price": [
+        "Decimal"
+      ],
+      "stream_id": [
+        "str"
+      ],
+      "times_viewed": [
+        "int"
+      ],
+      "total_price": [
+        "Decimal"
+      ],
+      "year": [
+        "str"
+      ]
+    },
+    "null_counts": {
+      "customer_id": 53245
+    },
+    "rows": 252359,
+    "countries": 32,
+    "start": "2019-08-01",
+    "end": "2019-12-06",
+    "observed_dates": 109,
+    "calendar_dates": 128,
+    "negative_prices": 2,
+    "repeat_identical_rows_within_file": 2919,
+    "dates_outside_filename_month": 0,
+    "total_revenue": "1048406.262",
+    "by_country": [
+      {
+        "country": "United Kingdom",
+        "rows": 230102,
+        "revenue": "931655.782"
+      },
+      {
+        "country": "France",
+        "rows": 4430,
+        "revenue": "26648.17"
+      },
+      {
+        "country": "Germany",
+        "rows": 4288,
+        "revenue": "18292.63"
+      },
+      {
+        "country": "EIRE",
+        "rows": 4289,
+        "revenue": "18236.24"
+      },
+      {
+        "country": "Singapore",
+        "rows": 36,
+        "revenue": "12305.48"
+      },
+      {
+        "country": "Hong Kong",
+        "rows": 88,
+        "revenue": "6504.31"
+      },
+      {
+        "country": "Spain",
+        "rows": 1205,
+        "revenue": "4498.48"
+      },
+      {
+        "country": "Portugal",
+        "rows": 805,
+        "revenue": "3597.17"
+      },
+      {
+        "country": "Belgium",
+        "rows": 957,
+        "revenue": "3576.27"
+      },
+      {
+        "country": "Netherlands",
+        "rows": 1116,
+        "revenue": "3340.43"
+      },
+      {
+        "country": "Switzerland",
+        "rows": 863,
+        "revenue": "2765.83"
+      },
+      {
+        "country": "Norway",
+        "rows": 659,
+        "revenue": "2635.16"
+      },
+      {
+        "country": "Italy",
+        "rows": 485,
+        "revenue": "2569.27"
+      },
+      {
+        "country": "Finland",
+        "rows": 300,
+        "revenue": "1869.96"
+      },
+      {
+        "country": "Channel Islands",
+        "rows": 377,
+        "revenue": "1446.68"
+      },
+      {
+        "country": "Cyprus",
+        "rows": 269,
+        "revenue": "1357.65"
+      },
+      {
+        "country": "Australia",
+        "rows": 370,
+        "revenue": "1238.44"
+      },
+      {
+        "country": "Israel",
+        "rows": 232,
+        "revenue": "865.88"
+      },
+      {
+        "country": "Sweden",
+        "rows": 208,
+        "revenue": "833.16"
+      },
+      {
+        "country": "Austria",
+        "rows": 219,
+        "revenue": "793.43"
+      },
+      {
+        "country": "Denmark",
+        "rows": 188,
+        "revenue": "579.38"
+      },
+      {
+        "country": "USA",
+        "rows": 269,
+        "revenue": "570.78"
+      },
+      {
+        "country": "Malta",
+        "rows": 80,
+        "revenue": "490.25"
+      },
+      {
+        "country": "Poland",
+        "rows": 106,
+        "revenue": "429.51"
+      },
+      {
+        "country": "Unspecified",
+        "rows": 142,
+        "revenue": "371.04"
+      },
+      {
+        "country": "RSA",
+        "rows": 58,
+        "revenue": "248.10"
+      },
+      {
+        "country": "Japan",
+        "rows": 68,
+        "revenue": "175.49"
+      },
+      {
+        "country": "Greece",
+        "rows": 36,
+        "revenue": "163.36"
+      },
+      {
+        "country": "United Arab Emirates",
+        "rows": 38,
+        "revenue": "152.32"
+      },
+      {
+        "country": "Iceland",
+        "rows": 58,
+        "revenue": "134.30"
+      },
+      {
+        "country": "Czech Republic",
+        "rows": 13,
+        "revenue": "56.32"
+      },
+      {
+        "country": "Canada",
+        "rows": 5,
+        "revenue": "4.99"
+      }
+    ],
+    "dataset_fingerprint": "a827164feaaf8c19c18d2adbdacbe6d68e1c3ce01999f510cb8cbe94f39fbba5",
+    "days_without_rows": 19
+  }
+}

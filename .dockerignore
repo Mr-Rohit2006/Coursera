@@ -1,0 +1,12 @@
+.git
+.venv
+**/__pycache__
+data
+**/cs-train
+**/cs-production
+state
+reports
+notebooks
+docs
+.env*
+*.log

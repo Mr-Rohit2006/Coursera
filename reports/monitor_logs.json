@@ -1,0 +1,812 @@
+{
+  "event_counts": {
+    "events_received": 51,
+    "scored": 44,
+    "pending": 0,
+    "before_actuals": 0,
+    "excluded": 7,
+    "duplicates": 0
+  },
+  "scores_by_scope": {
+    "Australia": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 88.52640244006514,
+        "mae": 88.52640244006514,
+        "bias": -88.52640244006514
+      },
+      "baseline": {
+        "rmse": 273.6600000000001,
+        "mae": 273.6600000000001,
+        "bias": 273.6600000000001
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Austria": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 60.16719140478068,
+        "mae": 60.16719140478068,
+        "bias": -60.16719140478068
+      },
+      "baseline": {
+        "rmse": 84.16999999999999,
+        "mae": 84.16999999999999,
+        "bias": -84.16999999999999
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Bahrain": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 1.0857096472006795,
+        "mae": 1.0857096472006795,
+        "bias": 1.0857096472006795
+      },
+      "baseline": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Belgium": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 318.99183818397404,
+        "mae": 318.99183818397404,
+        "bias": -318.99183818397404
+      },
+      "baseline": {
+        "rmse": 31.199999999999932,
+        "mae": 31.199999999999932,
+        "bias": 31.199999999999932
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Bermuda": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "baseline": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Brazil": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 3.034859234234234,
+        "mae": 3.034859234234234,
+        "bias": 3.034859234234234
+      },
+      "baseline": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Canada": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 151.20837435629343,
+        "mae": 151.20837435629343,
+        "bias": 151.20837435629343
+      },
+      "baseline": {
+        "rmse": 716.73,
+        "mae": 716.73,
+        "bias": 716.73
+      },
+      "novelty_rate": 1.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Channel Islands": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 325.4009975748585,
+        "mae": 325.4009975748585,
+        "bias": -325.4009975748585
+      },
+      "baseline": {
+        "rmse": 513.4599999999999,
+        "mae": 513.4599999999999,
+        "bias": -513.4599999999999
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Cyprus": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 203.75836227254146,
+        "mae": 203.75836227254146,
+        "bias": 203.75836227254146
+      },
+      "baseline": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Czech Republic": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 0.3939545454545454,
+        "mae": 0.3939545454545454,
+        "bias": 0.3939545454545454
+      },
+      "baseline": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Denmark": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 90.1806461278258,
+        "mae": 90.1806461278258,
+        "bias": 90.1806461278258
+      },
+      "baseline": {
+        "rmse": 44.419999999999995,
+        "mae": 44.419999999999995,
+        "bias": -44.419999999999995
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "EIRE": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 654.79314140726,
+        "mae": 654.79314140726,
+        "bias": -654.79314140726
+      },
+      "baseline": {
+        "rmse": 2046.300000000001,
+        "mae": 2046.300000000001,
+        "bias": -2046.300000000001
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "European Community": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 38.92837931005179,
+        "mae": 38.92837931005179,
+        "bias": 38.92837931005179
+      },
+      "baseline": {
+        "rmse": 92.95,
+        "mae": 92.95,
+        "bias": 92.95
+      },
+      "novelty_rate": 1.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Finland": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 271.8286531849347,
+        "mae": 271.8286531849347,
+        "bias": -271.8286531849347
+      },
+      "baseline": {
+        "rmse": 2.7700000000000387,
+        "mae": 2.7700000000000387,
+        "bias": -2.7700000000000387
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "France": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 2113.5885699906357,
+        "mae": 2113.5885699906357,
+        "bias": 2113.5885699906357
+      },
+      "baseline": {
+        "rmse": 375.17999999999984,
+        "mae": 375.17999999999984,
+        "bias": -375.17999999999984
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Germany": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 110.63769669884368,
+        "mae": 110.63769669884368,
+        "bias": -110.63769669884368
+      },
+      "baseline": {
+        "rmse": 233.42000000000007,
+        "mae": 233.42000000000007,
+        "bias": 233.42000000000007
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Greece": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 302.6605141096723,
+        "mae": 302.6605141096723,
+        "bias": 302.6605141096723
+      },
+      "baseline": {
+        "rmse": 145.03,
+        "mae": 145.03,
+        "bias": 145.03
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Hong Kong": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 1892.1568717460214,
+        "mae": 1892.1568717460214,
+        "bias": 1892.1568717460214
+      },
+      "baseline": {
+        "rmse": 414.75,
+        "mae": 414.75,
+        "bias": -414.75
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Iceland": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 84.36143884024587,
+        "mae": 84.36143884024587,
+        "bias": 84.36143884024587
+      },
+      "baseline": {
+        "rmse": 68.24,
+        "mae": 68.24,
+        "bias": 68.24
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Israel": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 686.3549259381788,
+        "mae": 686.3549259381788,
+        "bias": -686.3549259381788
+      },
+      "baseline": {
+        "rmse": 640.72,
+        "mae": 640.72,
+        "bias": -640.72
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Italy": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 403.9241329223659,
+        "mae": 403.9241329223659,
+        "bias": -403.9241329223659
+      },
+      "baseline": {
+        "rmse": 405.34999999999997,
+        "mae": 405.34999999999997,
+        "bias": -405.34999999999997
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Japan": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 8.002816281399884,
+        "mae": 8.002816281399884,
+        "bias": 8.002816281399884
+      },
+      "baseline": {
+        "rmse": 52.85,
+        "mae": 52.85,
+        "bias": 52.85
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Korea": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 0.11226488095238096,
+        "mae": 0.11226488095238096,
+        "bias": 0.11226488095238096
+      },
+      "baseline": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Lebanon": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 0.8016989529669081,
+        "mae": 0.8016989529669081,
+        "bias": 0.8016989529669081
+      },
+      "baseline": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Lithuania": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 93.41753896416061,
+        "mae": 93.41753896416061,
+        "bias": 93.41753896416061
+      },
+      "baseline": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Malta": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 3178.167239241049,
+        "mae": 3178.167239241049,
+        "bias": 3178.167239241049
+      },
+      "baseline": {
+        "rmse": 273.41999999999996,
+        "mae": 273.41999999999996,
+        "bias": -273.41999999999996
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Netherlands": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 227.48223828375433,
+        "mae": 227.48223828375433,
+        "bias": -227.48223828375433
+      },
+      "baseline": {
+        "rmse": 789.4200000000001,
+        "mae": 789.4200000000001,
+        "bias": -789.4200000000001
+      },
+      "novelty_rate": 1.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Nigeria": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 56.58347410733827,
+        "mae": 56.58347410733827,
+        "bias": 56.58347410733827
+      },
+      "baseline": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Norway": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 271.5837099137336,
+        "mae": 271.5837099137336,
+        "bias": -271.5837099137336
+      },
+      "baseline": {
+        "rmse": 333.81000000000006,
+        "mae": 333.81000000000006,
+        "bias": -333.81000000000006
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Poland": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 115.64804900379744,
+        "mae": 115.64804900379744,
+        "bias": 115.64804900379744
+      },
+      "baseline": {
+        "rmse": 188.55,
+        "mae": 188.55,
+        "bias": 188.55
+      },
+      "novelty_rate": 1.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Portugal": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 638.2355615241488,
+        "mae": 638.2355615241488,
+        "bias": 638.2355615241488
+      },
+      "baseline": {
+        "rmse": 110.31,
+        "mae": 110.31,
+        "bias": 110.31
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "RSA": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "baseline": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Saudi Arabia": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "baseline": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Singapore": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 4.4741129343629344,
+        "mae": 4.4741129343629344,
+        "bias": 4.4741129343629344
+      },
+      "baseline": {
+        "rmse": 230.46,
+        "mae": 230.46,
+        "bias": 230.46
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Spain": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 344.81494355105156,
+        "mae": 344.81494355105156,
+        "bias": -344.81494355105156
+      },
+      "baseline": {
+        "rmse": 283.4700000000006,
+        "mae": 283.4700000000006,
+        "bias": -283.4700000000006
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Sweden": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 225.8885660482827,
+        "mae": 225.8885660482827,
+        "bias": 225.8885660482827
+      },
+      "baseline": {
+        "rmse": 109.33999999999997,
+        "mae": 109.33999999999997,
+        "bias": -109.33999999999997
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Switzerland": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 48.29389685420168,
+        "mae": 48.29389685420168,
+        "bias": -48.29389685420168
+      },
+      "baseline": {
+        "rmse": 1029.88,
+        "mae": 1029.88,
+        "bias": 1029.88
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Thailand": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 60.122437753836344,
+        "mae": 60.122437753836344,
+        "bias": 60.122437753836344
+      },
+      "baseline": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "USA": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 145.5968308491047,
+        "mae": 145.5968308491047,
+        "bias": 145.5968308491047
+      },
+      "baseline": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "United Arab Emirates": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 100.85925040636081,
+        "mae": 100.85925040636081,
+        "bias": 100.85925040636081
+      },
+      "baseline": {
+        "rmse": 114.82,
+        "mae": 114.82,
+        "bias": -114.82
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "United Kingdom": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 33313.29935389671,
+        "mae": 33313.29935389671,
+        "bias": 33313.29935389671
+      },
+      "baseline": {
+        "rmse": 46722.091,
+        "mae": 46722.091,
+        "bias": 46722.091
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "Unspecified": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 116.07201075550438,
+        "mae": 116.07201075550438,
+        "bias": -116.07201075550438
+      },
+      "baseline": {
+        "rmse": 372.10999999999996,
+        "mae": 372.10999999999996,
+        "bias": 372.10999999999996
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "West Indies": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 95.8113918339165,
+        "mae": 95.8113918339165,
+        "bias": 95.8113918339165
+      },
+      "baseline": {
+        "rmse": 0.0,
+        "mae": 0.0,
+        "bias": 0.0
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    },
+    "all": {
+      "scored_windows": 1,
+      "model": {
+        "rmse": 31085.205435882177,
+        "mae": 31085.205435882177,
+        "bias": 31085.205435882177
+      },
+      "baseline": {
+        "rmse": 43836.081000000006,
+        "mae": 43836.081000000006,
+        "bias": 43836.081000000006
+      },
+      "novelty_rate": 0.0,
+      "alerts": {
+        "rmse_above_baseline": false,
+        "novelty_rate_high": false
+      }
+    }
+  },
+  "mode": "logs",
+  "model_version": "v1-88d4d8e19a74",
+  "candidate": "forest_leaf_20",
+  "actuals_fingerprint": "a827164feaaf8c19c18d2adbdacbe6d68e1c3ce01999f510cb8cbe94f39fbba5",
+  "actuals_start": "2019-08-01",
+  "actuals_end": "2019-12-06",
+  "minimum_alert_windows": 20,
+  "novelty_alert_rate": 0.2
+}

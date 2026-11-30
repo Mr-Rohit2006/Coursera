@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.env
+.env.*
+data/
+cs-train/
+cs-production/
+state/
+*.joblib
+*.sqlite3*
+*.log
+*.tmp
